@@ -1,0 +1,1988 @@
+[
+  {
+    "id": "e-4",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a",
+    "target": {
+      "selector": ".divider-stroke",
+      "originalId": "687dc82d4b266e06a293f643|a6424cb9-f801-8593-7eb1-893037873f68",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-5",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".color-variant",
+      "originalId": "a7c51873-3a03-9134-5917-c6c1444bb2f6",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-6",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".component-category-heading",
+      "originalId": "687dc82d4b266e06a293f643|a6424cb9-f801-8593-7eb1-893037873f57",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-7",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".button-variant",
+      "originalId": "687dc82d4b266e06a293f643|a6424cb9-f801-8593-7eb1-893037873ff5",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-13",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dc82d4b266e06a293f643|a6424cb9-f801-8593-7eb1-893037873ff4",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-14",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".typography-variant",
+      "originalId": "687dc82d4b266e06a293f643|a6424cb9-f801-8593-7eb1-893037873f97",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-21",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".authentication_form-block",
+      "originalId": "687f0d447983983ebf33efe0|0e8831f8-196d-70f7-5713-ad20e2c297d7",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-23",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".license_card",
+      "originalId": "687f3c1106c4a485f617da93|465290bc-1cf3-333e-4dc2-4579c29bbc76",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-25",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".changelog_card",
+      "originalId": "687f40a92aeca7643b3860f7|09e12309-f35b-eec0-3fad-330a18895a54",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-27",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".legal_row-heading-wrapper",
+      "originalId": "683a8dc5a802d799cfedfc76|d5d2022d-0a29-c3fb-c96f-857ff4fe88f1",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-29",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".legal_row-contents-wrapper",
+      "originalId": "683a8dc5a802d799cfedfc76|d5d2022d-0a29-c3fb-c96f-857ff4fe88f5",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-31",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-8",
+    "target": {
+      "id": "687f5ad08a18ca04387378a6|3f53d78f-c199-97cd-ffa1-d6e4f2cb06a0",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": true,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-33",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-8",
+    "target": {
+      "id": "294715e0-cddf-61f1-dff9-3d123e966e39",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": true,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-35",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".checkout-form-block",
+      "originalId": "6880583fbb7096b0e87e836e|93ffc3cb-2f3d-d04d-6dca-15ca2091a4a0",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-37",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6880583fbb7096b0e87e836e|93ffc3cb-2f3d-d04d-6dca-15ca2091a521",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-39",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-9",
+    "target": {
+      "id": "6880583fbb7096b0e87e836e|93ffc3cb-2f3d-d04d-6dca-15ca2091a523",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-53",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".heading-badge-wrapper",
+      "originalId": "94a82b37-5f0e-59e5-c9a7-68845b6e1696",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-55",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".page-heading",
+      "originalId": "69962359-20b2-c695-0c6c-9f94b9ace4bd",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-57",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".text_paragraph-regular.heading-paragraph",
+      "originalId": "69962359-20b2-c695-0c6c-9f94b9ace4bf",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-59",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "68805434fed15b7bc7c07705|82a9d4a0-0a53-cf11-ea49-d555d4b53b12",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-61",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "68805434fed15b7bc7c07705|572110c8-cdbe-1ddb-54a4-01efc84d8835",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-63",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-19",
+    "target": {
+      "selector": ".footer_divider",
+      "originalId": "5dbc406c-2767-c97e-fe4d-659018e1589b",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-65",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687f5696a59eb39cc04de836|e816a711-0344-7cac-ee4e-1961b0468d6a",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-67",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".shop-card",
+      "originalId": "6880583fbb7096b0e87e833f|79bfe818-56a4-9819-b4fb-dd4d870f2d0b",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-71",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "294715e0-cddf-61f1-dff9-3d123e966e39",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-81",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6880583fbb7096b0e87e8327|ab5eefbf-6f12-1e8d-87db-0fe444e06617",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-83",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6880583fbb7096b0e87e8327|7c749f13-ce21-8495-ce63-2c947f8bbbd5",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-85",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6880583fbb7096b0e87e8327|58fb4494-e4df-b26d-8846-a509fa483259",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-87",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6880583fbb7096b0e87e8327|9c02063c-3914-02e4-a16b-cede63121080",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-89",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6880583fbb7096b0e87e8327|8e3fd533-a669-6bb0-0437-326cd16d3682",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-91",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6881f5477ba5323734bf04d4|247c17f2-45a4-7236-87ee-c148f4945e2b",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-93",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6881f5477ba5323734bf04d4|4ff7b0fc-b07c-be8c-c4db-c92d6026a73f",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-95",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".blog-details-card",
+      "originalId": "6881f5477ba5323734bf04d4|6c682adb-eecd-835b-adb9-fbff6552362f",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-97",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6881f5477ba5323734bf04d4|a648edff-0e9f-7832-de00-d27dcdf2379c",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-99",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6884701ed389d8df99d36594|ce3494ad-6b3b-b07d-b699-46118d66393a",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-101",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6884701ed389d8df99d36594|1bfdad5c-d087-13c2-4dd4-726cb7207227",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-103",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".doctor-details-rich-text",
+      "originalId": "6884701ed389d8df99d36594|4a8bdcd1-a682-2916-07d7-d47a51ca309b",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-105",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6884701ed389d8df99d36594|160bc736-8db2-f374-69a6-3a989d01305a",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-107",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".doctor-details-middle-card-contents",
+      "originalId": "6884701ed389d8df99d36594|6470c3af-b0c6-e707-5141-6717f7efaad6",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-109",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-22",
+    "target": {
+      "selector": ".stats-divider",
+      "originalId": "6884701ed389d8df99d36594|0249012b-4ac0-291b-00b8-ab6952c8fee3",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-111",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6884701ed389d8df99d36594|f1c1818b-ba9e-d998-04ff-b25d5c9f6bee",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-113",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6884701ed389d8df99d36594|1d55b50b-4bef-2f45-9ba2-7c9178402d56",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-115",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".service-details-image-wrapper",
+      "originalId": "68849d67ea775e47675af70b|b6f5ed63-4463-66c8-d6c4-42a011e8ceb5",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-117",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "68849d67ea775e47675af70b|902a0e22-db8a-9a0d-f3ec-5eeca317e554",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 3,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-119",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "68849d67ea775e47675af70b|7be451bb-d836-ade2-58f1-9c2280fd79d4",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-121",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".service-details-wcu-contents",
+      "originalId": "68849d67ea775e47675af70b|13488555-724e-23ab-c7a7-9fc05fe5ff01",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-123",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "68849d67ea775e47675af70b|420098bf-24ac-69e5-5851-5d9b9ee9c97a",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-125",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".service-card",
+      "originalId": "68849d67ea775e47675af70b|89dbf494-0dab-a19a-ba70-7cca06b2892d",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-129",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687f541a7851e91e17ae4200|8b9be4d7-4013-cdce-6530-ae2af4b2b903",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-131",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687f4340aa7524a8fe9603e1|b01ae261-6540-97b5-0b12-ee715d1fb19a",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-133",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687f40a92aeca7643b3860f7|e0be093b-b662-4d70-ccd6-3ebb9b8fe74f",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-135",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687f5ad08a18ca04387378a6|2ce7a934-b261-ba4f-d178-57f7c2e133ef",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-137",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687f5ad08a18ca04387378a6|bf4de313-abfd-53ce-fe83-eb6e94344a3c",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-139",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6881b89355ad06ef3bd68f1f|fe04b484-a29a-74f8-7209-a98a40034b75",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-141",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".contact-details-card",
+      "originalId": "6881b89355ad06ef3bd68f1f|50bd1132-b9b4-6629-b6dd-33b7ede6551c",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-143",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".faq-dropdown",
+      "originalId": "d7701e5d-5168-432b-7653-1cc0a1096a09",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-145",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".blog-card",
+      "originalId": "6881f0700bf98961dbf3ae59|8c674df3-eac5-c2f5-318b-d6f0980167ee",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-149",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "688465347aae78d41d06b26f|867187a6-3cee-e02d-3a51-eb2798985db9",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-151",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".about-second-section-side-image-wrapper",
+      "originalId": "6885a0a2c66e32973b7dcc27|83dcd109-775c-9575-7819-70014eed366b",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-153",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".about-second-section-contents-wrapper",
+      "originalId": "6885a0a2c66e32973b7dcc27|fb00cce4-e241-e9af-a0f2-a46480c98765",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-155",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6885a0a2c66e32973b7dcc27|0eb030b6-859a-88f9-7dc5-9978cc8b52c5",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-159",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-27",
+    "target": {
+      "selector": ".stats-years-experience-counter-wrapper",
+      "originalId": "6885a0a2c66e32973b7dcc27|2100bbd6-cda7-897c-c9d3-bfe0c0eec4d4",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-161",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-28",
+    "target": {
+      "selector": ".stats-client-satisfaction-counter-wrapper",
+      "originalId": "6885a0a2c66e32973b7dcc27|422bda7b-b593-c5b4-8d95-79b5acc47304",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-163",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-29",
+    "target": {
+      "selector": ".stats-certified-specialists-counter-wrapper",
+      "originalId": "6885a0a2c66e32973b7dcc27|da0fa3a6-6ea1-d6df-d217-7fb05fb48ad7",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-165",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-30",
+    "target": {
+      "selector": ".stats-awards-counter-wrapper",
+      "originalId": "6885a0a2c66e32973b7dcc27|9b00ca87-d0e2-4b7d-df0b-5f93392dd25b",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-167",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".about-fourth-section-card",
+      "originalId": "6885a0a2c66e32973b7dcc27|316a8066-a3d2-5cfe-42bc-6e1f3bdf9c9e",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-175",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|e9277aff-18e0-e464-cc66-ce3eeebe18fb",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-177",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|af77e76d-29a5-93f6-0413-698875f61ef5",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-179",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|17b116c5-683e-6188-988c-42568fca647e",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-183",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|47ddb960-c15d-58e4-bc76-90446a0aad9c",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-185",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|133cf11b-2933-2b13-9882-89f267121602",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-187",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".about-stat-contents",
+      "originalId": "6885a0a2c66e32973b7dcc27|4f765623-9104-eb91-ca3c-6b71c7cc5000",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-191",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".wcu-card",
+      "originalId": "687dbda1698c0a7c3f05d5b3|a809743d-6733-a6c4-233b-357b6e0dbf66",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-201",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|6680f070-29d1-b44e-f501-1a35382226f7",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-205",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-33",
+    "target": {
+      "selector": ".wcu-card",
+      "originalId": "687dbda1698c0a7c3f05d5b3|a809743d-6733-a6c4-233b-357b6e0dbf66",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": true,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-207",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".gsap-contents-wrap",
+      "originalId": "68bd12d57f8990eb1e2e9767|3b1af806-ea3c-e5ab-ed7b-0ffac265acf6",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 5,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-211",
+    "eventTypeId": "SCROLLING_IN_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "actionListId": "a-34",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|90f8caf0-58ed-c0a2-540e-1d346e3ca009",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": [
+      {
+        "continuousParameterGroupId": "a-34-p",
+        "smoothing": 90,
+        "startsEntering": true,
+        "addStartOffset": false,
+        "addOffsetValue": 50,
+        "startsExiting": false,
+        "addEndOffset": false,
+        "endOffsetValue": 50
+      }
+    ]
+  },
+  {
+    "id": "e-212",
+    "eventTypeId": "SCROLLING_IN_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "actionListId": "a-35",
+    "target": {
+      "id": "f5c49198-517f-9c2e-0fe4-dc4c3441a8e9",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": [
+      {
+        "continuousParameterGroupId": "a-35-p",
+        "smoothing": 90,
+        "startsEntering": true,
+        "addStartOffset": false,
+        "addOffsetValue": 50,
+        "startsExiting": false,
+        "addEndOffset": false,
+        "endOffsetValue": 50
+      }
+    ]
+  },
+  {
+    "id": "e-213",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|81d6c82b-ac0e-e433-d391-c18207d95506",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-215",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|2f15e4a3-7bdb-3c64-30c2-e11968e028e7",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-217",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|a60f572a-a142-bbea-7d1a-6516aa8d29c1",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-219",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "cb7cc603-9177-f5fb-177a-33f0985b899d",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-221",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".slide-from-bottom",
+      "originalId": "de76cc6c-27ed-1856-5d1e-f9ba46882bfb",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-223",
+    "eventTypeId": "SCROLLING_IN_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "actionListId": "a-34",
+    "target": {
+      "id": "6885a0a2c66e32973b7dcc27|c8545566-a72d-0aee-9785-a437ef1a8489",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": [
+      {
+        "continuousParameterGroupId": "a-34-p",
+        "smoothing": 90,
+        "startsEntering": true,
+        "addStartOffset": false,
+        "addOffsetValue": 50,
+        "startsExiting": false,
+        "addEndOffset": false,
+        "endOffsetValue": 50
+      }
+    ]
+  },
+  {
+    "id": "e-224",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6885a0a2c66e32973b7dcc27|c8545566-a72d-0aee-9785-a437ef1a848a",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-226",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6885a0a2c66e32973b7dcc27|71f5dc7a-ecd1-61ae-2b98-164912549d39",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-232",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "68849d67ea775e47675af70b|7bef6e7e-2499-db1a-ae96-4a86ccc8f717",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-238",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "selector": ".home-hero-card",
+      "originalId": "687dbda1698c0a7c3f05d5b3|17852273-496b-2517-fe9b-95883d70ed61",
+      "appliesTo": "CLASS"
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-240",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInLeft",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|17852273-496b-2517-fe9b-95883d70ed61",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "LEFT",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-242",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInRight",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|02f62b25-bbcc-7c18-5114-b3c8fe68ae44",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "RIGHT",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-244",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInLeft",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|8c3ca476-14f6-c1b0-f290-1c8a12b07ea0",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "LEFT",
+      "effectIn": true
+    }
+  },
+  {
+    "id": "e-246",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "custom",
+    "actionTypeId": "GENERAL_START_ACTION",
+    "actionListId": "a-43",
+    "target": {
+      "id": "687dbda1698c0a7c3f05d5b3|d5832444-e32a-1d94-4eaa-a92151e69f13",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 40,
+      "scrollOffsetUnit": "%",
+      "delay": null,
+      "direction": null,
+      "effectIn": null
+    }
+  },
+  {
+    "id": "e-250",
+    "eventTypeId": "SCROLLING_IN_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "GENERAL_CONTINUOUS_ACTION",
+    "actionListId": "a-34",
+    "target": {
+      "id": "6885a0a2c66e32973b7dcc27|e72aa271-d874-07e8-1e94-4ba30198368e",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": [
+      {
+        "continuousParameterGroupId": "a-34-p",
+        "smoothing": 90,
+        "startsEntering": true,
+        "addStartOffset": false,
+        "addOffsetValue": 50,
+        "startsExiting": false,
+        "addEndOffset": false,
+        "endOffsetValue": 50
+      }
+    ]
+  },
+  {
+    "id": "e-251",
+    "eventTypeId": "SCROLL_INTO_VIEW",
+    "animationType": "preset",
+    "actionTypeId": "SLIDE_EFFECT",
+    "actionListId": "slideInBottom",
+    "target": {
+      "id": "6885a0a2c66e32973b7dcc27|e72aa271-d874-07e8-1e94-4ba30198368f",
+      "appliesTo": "ELEMENT",
+      "styleBlockIds": []
+    },
+    "config": {
+      "loop": false,
+      "playInReverse": false,
+      "scrollOffsetValue": 10,
+      "scrollOffsetUnit": "%",
+      "delay": 200,
+      "direction": "BOTTOM",
+      "effectIn": true
+    }
+  }
+]

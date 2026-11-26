@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #044340;
+  --primary-dark: #022927;
+  --primary-light: #085a56;
+  --secondary: #9ce069;
+  --secondary-hover: #8ad057;
+  --accent-green: #5cae1f;
+  --container: #fcfaf7;
+  --paragraph: #59595d;
+  --stroke: #cbcbcb;
+  --black: #040404;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+html,
+body {
+  overflow-x: clip;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+html {
+  scroll-behavior: auto;
+  font-family: var(--font-poppins);
+  color: var(--paragraph);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body.modal-open .floating-action-dock {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-bricolage);
+  color: var(--primary);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+/* Webflow marquee infinite keyframes */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-infinite-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 25s linear infinite;
+  will-change: transform;
+}
+
+.animate-infinite-marquee:hover {
+  animation-play-state: paused;
+}
+
+body.modal-open .animate-infinite-marquee {
+  animation-play-state: paused !important;
+}
+
+@keyframes modalScrimIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalPanelIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-modal-scrim {
+  animation: modalScrimIn 140ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-modal-panel {
+  animation: modalPanelIn 160ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* Services card interactive transitions */
+.services-card-transition {
+  transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.services-card-transition:hover {
+  background-image: url('/images/service-card-bg.webp');
+  background-position: center;
+  background-size: cover;
+}
+
+/* Atmospheric hero highlight */
+.hero-care-highlight {
+  background-image: linear-gradient(90deg, #9ce069, rgba(255, 255, 255, 0));
+  border-left: 2.5px solid #5cae1f;
+  padding-left: 6px;
+  display: inline-block;
+}

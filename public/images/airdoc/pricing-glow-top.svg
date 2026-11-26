@@ -1,0 +1,35 @@
+<svg width="563" height="525" viewBox="0 0 563 525" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_f_2441_4649)">
+<g filter="url(#filter1_f_2441_4649)">
+<path d="M132.681 446.76H124.566L100 100C100 100 214.716 187.119 290.147 191.272L483.3 201.906C495.882 216.737 418.545 245.741 367.349 247.677C185.364 254.56 144.356 345.068 132.681 446.76Z" fill="#4C3673"/>
+</g>
+<g filter="url(#filter2_f_2441_4649)">
+<path d="M128.52 342.451H121.8L100 100C100 100 180.769 154.441 232.522 153.506L365.043 151.112C375.461 163.392 365.232 176.008 322.839 177.611C172.145 183.31 138.187 258.25 128.52 342.451Z" fill="#B5ECA9"/>
+</g>
+<g filter="url(#filter3_f_2441_4649)">
+<path d="M141.288 314.076H135.748L114 111C114 111 184.37 158.933 227.042 158.162C269.714 157.39 351.523 158.162 351.523 158.162C360.113 168.295 336.467 176.73 301.511 178.053C177.259 182.756 149.26 244.595 141.288 314.076Z" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_2441_4649" x="44.972" y="44.972" width="494.719" height="456.816" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="27.514" result="effect1_foregroundBlur_2441_4649"/>
+</filter>
+<filter id="filter1_f_2441_4649" x="22.6104" y="22.6105" width="539.443" height="501.539" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="38.6948" result="effect1_foregroundBlur_2441_4649"/>
+</filter>
+<filter id="filter2_f_2441_4649" x="0" y="0" width="468.818" height="442.451" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="50" result="effect1_foregroundBlur_2441_4649"/>
+</filter>
+<filter id="filter3_f_2441_4649" x="84" y="81" width="299.293" height="263.076" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="15" result="effect1_foregroundBlur_2441_4649"/>
+</filter>
+</defs>
+</svg>
